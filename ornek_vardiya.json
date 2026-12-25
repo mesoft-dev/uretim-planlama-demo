@@ -1,0 +1,11 @@
+{
+  "hatlar": ["Paket-01", "Paket-02"],
+  "baslangic": "07:30",
+  "hedef": "09:15",
+  "emirler": [
+    {"is_emri": "IE-101", "adet": 120, "cevrim_sn": 15},
+    {"is_emri": "IE-102", "adet": 180, "cevrim_sn": 15},
+    {"is_emri": "IE-103", "adet": 150, "cevrim_sn": 12},
+    {"is_emri": "IE-104", "adet": 225, "cevrim_sn": 20}
+  ]
+}

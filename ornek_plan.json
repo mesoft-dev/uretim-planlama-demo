@@ -1,0 +1,42 @@
+{
+  "yontem": "or_tools",
+  "baslangic": "07:30",
+  "bitis": "09:15",
+  "sure_dk": 105,
+  "hedef": "09:15",
+  "kalan_dk": 0,
+  "hat_yukleri_dk": {
+    "Paket-01": 75,
+    "Paket-02": 105
+  },
+  "cizelge": [
+    {
+      "is_emri": "IE-101",
+      "hat": "Paket-02",
+      "baslangic": "07:30",
+      "bitis": "08:00",
+      "sure_dk": 30
+    },
+    {
+      "is_emri": "IE-102",
+      "hat": "Paket-02",
+      "baslangic": "08:00",
+      "bitis": "08:45",
+      "sure_dk": 45
+    },
+    {
+      "is_emri": "IE-103",
+      "hat": "Paket-02",
+      "baslangic": "08:45",
+      "bitis": "09:15",
+      "sure_dk": 30
+    },
+    {
+      "is_emri": "IE-104",
+      "hat": "Paket-01",
+      "baslangic": "07:30",
+      "bitis": "08:45",
+      "sure_dk": 75
+    }
+  ]
+}
