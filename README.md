@@ -1,5 +1,8 @@
 # İki hatta üretim planlama · Google OR-Tools ve Qiskit
 
+> **Built by [MeSoft](https://mesoft.dev) — Turkey-based On-Premise AI & SAP/ERP Engineering**
+> Türkiye genelindeki KOBİ ve fabrikalar için [Fabrika Dijitalleşmesi (TR)](https://mesoft.dev/tr/solutions/fabrika-dijitallesmesi) · [Factory Digitalization (EN)](https://mesoft.dev/en/solutions/factory-digitalization) · [SAP/ERP & Fabrika Otomasyonu Rehberi](https://mesoft.dev/tr/blog/turkiye-sap-erp-entegrasyonu-ve-fabrika-otomasyonu-karsilastirma-rehberi)
+
 Bir vardiyadaki iş emirlerini iki eş hatta dağıtın, son işin ne zaman biteceğini ve sevkiyata kaç dakika kaldığını hesaplayın. Örnekler Python ile yerelde çalışır. Gerçek MES bağlantısı veya kuantum hesabı gerekmez.
 
 **[Müşteri verisine uyarlama](UYARLAMA.md)** · [Örnek vardiya](ornek_vardiya.json) · [Örnek çıktı](ornek_plan.json) · [Tanıtım PDF’si](VAKA-02.pdf)
